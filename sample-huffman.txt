@@ -1,0 +1,27 @@
+Huffman Coding Sample File
+
+This file is a sample for the Huffman File Studio project.
+The same words appear many times so the compressor can find repeated bytes.
+
+Red blue green yellow red blue green yellow
+Red blue green yellow red blue green yellow
+Red blue green yellow red blue green yellow
+Red blue green yellow red blue green yellow
+Red blue green yellow red blue green yellow
+Red blue green yellow red blue green yellow
+Red blue green yellow red blue green yellow
+Red blue green yellow red blue green yellow
+
+The quick brown fox jumps over the lazy dog.
+The quick brown fox jumps over the lazy dog.
+The quick brown fox jumps over the lazy dog.
+The quick brown fox jumps over the lazy dog.
+The quick brown fox jumps over the lazy dog.
+The quick brown fox jumps over the lazy dog.
+The quick brown fox jumps over the lazy dog.
+The quick brown fox jumps over the lazy dog.
+
+Numbers: 0123456789 0123456789 0123456789
+Symbols: ! @ # $ % ^ & * ( ) ! @ # $ % ^ & * ( )
+
+End of sample file.
